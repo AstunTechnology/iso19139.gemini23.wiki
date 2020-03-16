@@ -8,4 +8,6 @@ This script will make a couple of changes to your metadata to make it compliant:
 
 1. Add or otherwise update the MetadataStandardName to UK GEMINI and the MetadataStandardVersion to 2.3
 2. Change the encoding of the access constraints and use limitations elements to meet the new standard, either making a best guess at moving your existing constraints into the correct encoding, or adding the default "no limitations" constraints as appropriate
-3. Add a default conformance report for datasets or services
+3. Add a conformance report for datasets or services (the default INSPIRE one) if one doesn't exist already
+4. Replace references to http://www.opengis.net/gml with http://www.opengis.net/gml/3.2
+5. Adds a default character encoding of UTF8 out of politeness really

@@ -1,1 +1,1 @@
-Welcome to the iso19139.gemini23 wiki!
+Guidance on using the GeoNetwork plugin, converting to Gemini 2.3, and other useful information. Please see the list of pages on the right for more information. If you experience a problem not listed in the guidance, please submit an issue and provide as much information as possible to allow us to replicate and hopefully fix it.

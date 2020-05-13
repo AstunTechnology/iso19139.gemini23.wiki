@@ -44,10 +44,9 @@ This conversion will make a couple of changes to your metadata to make it compli
     "type": "fixed-params",
     "params": []
   },`
-
-* Restart geonetwork and go to the admin console/tools/batch process tab. Select the records you wish to convert and then in the "Configure a process" dropdown list choose `xml_gemini22gemini23` and click "run". If you can't see the option then check you have the correct version of Gemini 2.2 (see the section in italics at the top) and check that you followed the step to add it to batch-process-cfg.json.
 * If you want to give the batch process a proper title, then you can add the translation string to `geonetwork\catalog\locales\en-custom.json` as follows:
 
     `{
     "xml_gemini22gemini23-schemaupgrade": "Convert from Gemini 2.2 to Gemini 2.3"
     }`
+* Restart geonetwork and go to the admin console/tools/batch process tab. Select the records you wish to convert and then in the "Configure a process" dropdown list choose `xml_gemini22gemini23-schemaupgrade`, or whatever translation you gave it in the step above and click "run".

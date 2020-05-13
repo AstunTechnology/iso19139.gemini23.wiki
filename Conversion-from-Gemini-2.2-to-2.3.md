@@ -36,10 +36,11 @@ This conversion will make a couple of changes to your metadata to make it compli
 
 ## Using as a batch process
 
+* The 3.4.x_Gemini23 and 3.8.x branches of Gemini 2.2 come with a copy of the transformation xsl, only it's called xml_gemini22gemini23-schemaupgrade.xsl. Because Rules. Check it's present in `iso19139.gemini22/process`, and if it's not, ensure you've definitely got the correct Gemini 2.2 branch.
 * Edit the file `geonetwork\catalog\config\batch-process-cfg.json` and add another entry (surrounded by `{}` and separated from other entries by a `,`) like this:
 
     `{
-    "key": "xml_gemini22gemini23",
+    "key": "xml_gemini22gemini23-schemaupgrade",
     "type": "fixed-params",
     "params": []
   },`
@@ -48,5 +49,5 @@ This conversion will make a couple of changes to your metadata to make it compli
 * If you want to give the batch process a proper title, then you can add the translation string to `geonetwork\catalog\locales\en-custom.json` as follows:
 
     `{
-    "xml_gemini22gemini23": "Convert from Gemini 2.2 to Gemini 2.3"
+    "xml_gemini22gemini23-schemaupgrade": "Convert from Gemini 2.2 to Gemini 2.3"
     }`

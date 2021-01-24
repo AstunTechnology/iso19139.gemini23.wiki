@@ -2,7 +2,7 @@ A number of options are available for converting from Gemini 2.2 to 2.3. See bel
 
 **Note that the underlying conversion cannot automatically create valid metadata. If the incoming metadata is invalid, then there's a good chance the converted metadata will be too.**
 
-*You must update Gemini 2.2 to the latest version of the 3.4.x-gemini23 branch to use both Gemini 2.2 and Gemini 2.3 in the same catalog*
+*If you are using GeoNetwork 3.4.x you must update Gemini 2.2 to the latest version of the 3.4.x-gemini23 branch to use both Gemini 2.2 and Gemini 2.3 in the same catalog. Otherwise choose the 3.8.x branch of Gemini 2.2 to work with either GeoNetwork 3.8.x or 3.10.x*
 
 This conversion will make a couple of changes to your metadata to make it compliant:
 
